@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <input type="number" id="yil" placeholder="Tug'ilgan yilingizni kiriting">
+    <button onclick="chiqar()">OK</button>
+    <h1 id="bir"></h1>
+    <script>
+        function topshiriq2() {
+            let javob = 0
+            for (i = 0; i <= 20; i += 1) {
+                javob = javob + i
+            }
+            document.getElementById('bir').innerHTML = javob
+        }
+
+        //topshiriq2()
+    function yoshHisobla(tugilganYil) {
+        let hozirgiYil = new Date().getFullYear();
+        return hozirgiYil - tugilganYil;
+    }
+
+    function chiqar() {
+        let yil = document.getElementById("yil").value;
+        let yosh = yoshHisobla(yil);
+        alert("Siz " + yosh + " yoshdasiz.");
+    }
+
+    </script>
+</body>
+
+</html>
